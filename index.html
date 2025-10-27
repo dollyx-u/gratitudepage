@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>My Journey, My Gratitude</title>
+  <style>
+    body {
+      font-family: 'Poppins', sans-serif;
+      background: linear-gradient(to bottom right, #fff7f3, #fff0e6);
+      color: #333;
+      margin: 0;
+      padding: 0;
+      line-height: 1.7;
+      overflow-x: hidden;
+    }
+    header {
+      text-align: center;
+      padding: 60px 20px 40px;
+      background-color: #fff;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+      border-bottom-left-radius: 30px;
+      border-bottom-right-radius: 30px;
+      position: relative;
+    }
+    header h1 {
+      font-size: 3rem;
+      color: #d17842;
+      margin-bottom: 10px;
+      animation: fadeInDown 1s ease-in-out;
+    }
+    header p {
+      color: #8c5c42;
+      font-style: italic;
+      font-size: 1.2rem;
+      animation: fadeInUp 1s ease-in-out;
+    }
+    section {
+      max-width: 850px;
+      margin: 40px auto;
+      padding: 40px;
+      background-color: #fff3f0;
+      border-radius: 25px;
+      box-shadow: 0 6px 20px rgba(0,0,0,0.08);
+      transition: transform 0.3s;
+      position: relative;
+    }
+    section:hover {
+      transform: translateY(-5px);
+    }
+    h2 {
+      color: #d17842;
+      margin-bottom: 15px;
+      font-size: 1.8rem;
+      text-align: center;
+    }
+    p, li {
+      font-size: 1.1rem;
+      margin-bottom: 12px;
+    }
+    ul {
+      margin-left: 20px;
+    }
+    footer {
+      text-align: center;
+      padding: 50px 20px;
+      background-color: #ffe6cc;
+      color: #8c5c42;
+      font-size: 1rem;
+      position: relative;
+    }
+    /* Surprise box */
+    .surprise-box {
+      text-align: center;
+      margin: 30px 0;
+    }
+    .surprise-btn {
+      background-color: #d17842;
+      color: #fff;
+      padding: 15px 30px;
+      font-size: 1.2rem;
+      border: none;
+      border-radius: 10px;
+      cursor: pointer;
+      transition: all 0.3s;
+    }
+    .surprise-btn:hover {
+      background-color: #b35c2e;
+      transform: scale(1.05);
+    }
+    .surprise-message {
+      display: none;
+      margin-top: 20px;
+      font-size: 1.2rem;
+      color: #8c5c42;
+      font-weight: 600;
+      animation: fadeIn 1s ease-in-out;
+    }
+    /* Image gallery */
+    .image-gallery {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  flex-wrap: wrap;
+  margin-top: 20px;
+}
+
+.image-gallery img {
+  width: 250px;
+  height: auto; /* Let height adjust naturally */
+  max-height: 300px; /* Prevent them from being too tall */
+  object-fit: contain; /* Show full image without cropping */
+  border-radius: 20px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  transition: transform 0.3s;
+}
+
+.image-gallery img:hover {
+  transform: scale(1.05);
+}
+    }
+    .image-gallery img {
+      width: 250px;
+      height: 200px;
+      object-fit: cover;
+      border-radius: 20px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+      margin: 10px;
+      transition: transform 0.3s;
+    }
+    .image-gallery img:hover {
+      transform: scale(1.05);
+    }
+    /* Floating hearts */
+    .floating-heart {
+      position: absolute;
+      font-size: 2rem;
+      color: #ff6b81;
+      animation: floatUp 6s linear infinite;
+    }
+    @keyframes fadeInDown { from { opacity: 0; transform: translateY(-30px); } to { opacity: 1; transform: translateY(0); } }
+    @keyframes fadeInUp { from { opacity: 0; transform: translateY(30px); } to { opacity: 1; transform: translateY(0); } }
+    @keyframes fadeIn { from { opacity: 0; } to { opacity: 1; } }
+    @keyframes floatUp {
+      0% { transform: translateY(100vh) scale(0.5); opacity: 0; }
+      50% { opacity: 1; }
+      100% { transform: translateY(-50px) scale(1); opacity: 0; }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>My Journey, My Gratitude</h1>
+    <p>A heartfelt message to my sister and brother-in-law</p>
+  </header>
+
+  <!-- Floating hearts effect -->
+  <div class="floating-heart" style="left: 10%; animation-delay: 0s;">❤️</div>
+  <div class="floating-heart" style="left: 30%; animation-delay: 2s;">💛</div>
+  <div class="floating-heart" style="left: 50%; animation-delay: 4s;">💖</div>
+  <div class="floating-heart" style="left: 70%; animation-delay: 1s;">💜</div>
+  <div class="floating-heart" style="left: 90%; animation-delay: 3s;">💗</div>
+
+  <!-- Image gallery for 3 pictures -->
+  <section>
+    <h2>📸 Special Memories</h2>
+    <div class="image-gallery">
+      <img src="a.jpeg" alt="Memory 1">
+      <img src="b.jpeg" alt="Memory 2">
+      <img src="c.jpeg" alt="Memory 3">
+    </div>
+  </section>
+
+  <section>
+    <h2>🏠 Welcome / Introduction</h2>
+    <p>Dear Sister & Brother-in-law,</p>
+    <p>I’ve wanted to put these words somewhere special not just in a message or letter, but in a space that truly shows how thankful I am. Nzahora mbashimira.</p>
+    <p>This page is a reflection of what my heart feels  deep gratitude, love, and respect for everything you’ve done for me.</p>
+  </section>
+
+  <section>
+    <h2>💛 My Beginning</h2>
+    <p>After high school, I had no job experience, no confidence, and no idea where to start. Ibitekerezo byarambanye byinshi nibaza aho nzakura akazi, nibaza uko nahindura ubuzima.But you didn’t look at what I lacked , you looked at my potential.</p>
+    <p>You gave me my first opportunity when no one else had. You trusted me with responsibilities I didn’t even believe I could handle. And through your trust, I found my strength.</p>
+  </section>
+
+  <section>
+    <h2>☕ The Journey We Built Together</h2>
+    <p>Working in the coffee shop has been more than just a job to me — it’s been a family, a school, and a home.</p>
+    <p>Every early morning and late evening taught me something new — patience, commitment, and care.</p>
+    <p>You both didn’t just give me a place to work; you gave me a place to grow.</p>
+  </section>
+
+  <section>
+    <h2>🌱 What I’ve Learned</h2>
+    <ul>
+      <li>To stay calm when things get busy.</li>
+      <li>To be responsible.</li>
+      <li>To care about people, not just work.</li>
+      <li>To take pride in doing small things well.</li>
+    </ul>
+    <p>You taught me that real growth doesn’t always come from big steps — it comes from showing up every single day with heart and honesty.</p>
+  </section>
+
+  <section>
+    <h2>✨ Your Support</h2>
+    <p>You gave me the chance to study on weekends and the flexibility to leave early when I needed to focus on my education and dreams.</p>
+    <p>Sinabona uko nabivuga ariko muri abantu beza, mugira umutima mwiza kandi Imana ijye ibakubira inshuro nyinshi ibyo mutanga. Amahirwe yose mumpa nikizere mu ngirira bisobanuye ikintu gikomeye kuri njye.</p>
+    <p>Thank you for believing in me and for treating me with love, patience, and respect.</p>
+  </section>
+
+  <section>
+    <h2>💌 Surprise Message 🎁</h2>
+    <div class="surprise-box">
+      <button class="surprise-btn" onclick="document.getElementById('surprise').style.display='block'; this.style.display='none';">Open My Heart</button>
+      <p class="surprise-message" id="surprise">ndabashimira kuba mufite uruhare runini mubuzima bwanjye kandi ndabashimira ku bwurukundo rwanyu nineza mu ngirira. imana ibahe umugisha . my family </p>
+    </div>
+  </section>
+
+  <section>
+  <h2>🙏 My Heartfelt Prayer</h2>
+  <p>Dear Sister & Brother-in-law,</p>
+  <p>Thank You, God, for placing these wonderful people in my life. I pray that You bless them abundantly for all the love, trust, and kindness they have shown me.</p>
+  <p>May their business grow beyond their dreams, filled with prosperity, success, and happiness. May every wish in their hearts be fulfilled, and may opportunities always come their way.</p>
+  <p>Protect their family, surround their home with love, peace, and joy. Bless their children with health, wisdom, and endless happiness.</p>
+  <p>Grant them strength in challenges, clarity in decisions, and courage to pursue every dream. May their hearts always overflow with love, and may life reward their goodness in ways beyond imagination.</p>
+  <p>Thank You for giving them the gift of family, the gift of hope, and the gift of each other. May they always feel Your guidance, protection, and blessings in every step of life.</p>
+  <p>Amen.</p>
+  <p><strong> in jesus name we pray </strong></p>
+</section>
+
+  <section>
+    <h2>❤️ My Thank You</h2>
+    <p>Thank you for giving me my first job. Thank you for trusting me when I was new and uncertain. Thank you for teaching me not only about work — but about love, patience, and loyalty.</p>
+    <p>I’ll always be proud to say my journey started with you, and I’ll always be thankful for the family I found in both of you.</p>
+  </section>
+
+  <section>
+    <h2>🌸 Closing Message</h2>
+    <p>This page is just a small “thank you” written from my heart , a reminder that your kindness, trust, and support changed my life in the best way.</p>
+    <p>With love and endless gratitude,</p>
+    <p><strong> muri aba agaciro gakomeye mu buzima bwanjye . nibyagaciro kubagira nkabavandimwe banjye .</strong></p>
+  </section>
+
+  <footer>
+    <p>© 2025 Umutoniwase Dorcas | Made with love and gratitude 💛</p>
+    <p>To my boss ANACLET & DENYSE MURI ABIBIHE BYOSE, NDABAKUNDA CYANE</p>
+  </footer>
+
+</body>
+</html>
